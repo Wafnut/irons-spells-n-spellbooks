@@ -19,6 +19,7 @@ import io.redspace.ironsspellbooks.entity.mobs.wizards.fire_boss.FireBossEntity;
 import io.redspace.ironsspellbooks.entity.mobs.wizards.priest.PriestEntity;
 import io.redspace.ironsspellbooks.entity.mobs.wizards.pyromancer.PyromancerEntity;
 import io.redspace.ironsspellbooks.entity.spells.*;
+import io.redspace.ironsspellbooks.entity.spells.CherryBlossomAura;
 import io.redspace.ironsspellbooks.entity.spells.acid_orb.AcidOrb;
 import io.redspace.ironsspellbooks.entity.spells.ball_lightning.BallLightning;
 import io.redspace.ironsspellbooks.entity.spells.black_hole.BlackHole;
@@ -422,6 +423,12 @@ public class EntityRegistry {
                     .sized(4f, .8f)
                     .clientTrackingRange(64)
                     .build(ResourceLocation.fromNamespaceAndPath(IronsSpellbooks.MODID, "earthquake_aoe").toString()));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<CherryBlossomAura>> CHERRY_BLOSSOM_AURA =
+            ENTITIES.register("cherry_blossom_aura", () -> EntityType.Builder.<CherryBlossomAura>of(CherryBlossomAura::new, MobCategory.MISC)
+                    .sized(4f, .8f)
+                    .clientTrackingRange(64)
+                    .build(ResourceLocation.fromNamespaceAndPath(IronsSpellbooks.MODID, "cherry_blossom_aura").toString()));
 
     public static final DeferredHolder<EntityType<?>, EntityType<PriestEntity>> PRIEST =
             ENTITIES.register("priest", () -> EntityType.Builder.of(PriestEntity::new, MobCategory.CREATURE)

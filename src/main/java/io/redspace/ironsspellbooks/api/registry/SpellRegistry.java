@@ -200,6 +200,7 @@ public class SpellRegistry {
     public static final Supplier<AbstractSpell> STOMP_SPELL = registerSpell(new StompSpell());
     public static final Supplier<AbstractSpell> GLUTTONY_SPELL = registerSpell(new GluttonySpell());
     public static final Supplier<AbstractSpell> TOUCH_DIG = registerSpell(new TouchDigSpell());
+    public static final Supplier<AbstractSpell> CHERRY_BLOSSOM_AURA_SPELL = registerSpell(new CherryBlossomAuraSpell());
 
     //VOID
     public static final Supplier<AbstractSpell> ABYSSAL_SHROUD_SPELL = registerSpell(new AbyssalShroudSpell());
